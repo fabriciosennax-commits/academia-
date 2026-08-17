@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-lime-accent: #d4ff00;
+  --color-dark-bg: #0a0a0a;
+  --color-dark-card: #111111;
+  --color-dark-elevated: #151515;
+  --color-dark-border: rgba(255, 255, 255, 0.1);
+  --color-offwhite: #f5f2ed;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #f5f2ed;
+  font-family: var(--font-sans);
+}
+
+/* Custom Scrollbar for Sophisticated Dark Theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4ff00;
+}

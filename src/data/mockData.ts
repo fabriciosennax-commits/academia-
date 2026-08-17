@@ -1,0 +1,317 @@
+import { Plan, Product, GymInfo } from '../types';
+import gymHeroImage from '../assets/images/gym_hero_action_1786642010381.jpg';
+import gymWorkoutActionImage from '../assets/images/gym_workout_action_1786642021959.jpg';
+import gymPersonalTrainerImage from '../assets/images/gym_personal_trainer_1786642036040.jpg';
+import wheyImage from '../assets/images/whey_protein_tub_1786640822498.jpg';
+import creatineImage from '../assets/images/creatine_supplement_1786640830720.jpg';
+import cerealBarImage from '../assets/images/cereal_protein_bar_1786640838295.jpg';
+
+export { gymHeroImage, gymWorkoutActionImage, gymPersonalTrainerImage };
+
+export const INITIAL_GYM_INFO: GymInfo = {
+  name: 'Academia Titan Fitness',
+  slogan: 'Alta performance, ambiente climatizado e suporte de instrutores qualificados.',
+  phone: '(11) 3344-5566',
+  email: 'contato@titanfitness.com.br',
+  pixKey: '11999887766',
+  address: 'Atendimento Central & Recepção',
+  openingHours: {
+    weekdays: 'Segunda a Sexta: 05:00 - 23:00',
+    saturday: 'Sábados: 08:00 - 18:00',
+    sunday: 'Domingos e Feriados: 09:00 - 14:00',
+  },
+};
+
+export const MOCK_PLANS: Plan[] = [
+  {
+    id: 'diaria-pass',
+    name: 'Passe Diário (Diária)',
+    cycle: 'diaria',
+    price: 25.0,
+    description: 'Acesso total por 1 dia inteiro sem fidelidade ou taxa de matrícula. Ideal para visitantes e treinos avulsos.',
+    features: [
+      'Acesso à área de musculação e aeróbico por 1 dia',
+      'Uso de armários rotativos e duchas quentes',
+      'Aulas coletivas liberadas no dia',
+      'Sem taxa de cancelamento ou contrato',
+      'Estacionamento gratuito por 2 horas',
+    ],
+    popular: false,
+    badge: 'Treino Avulso',
+  },
+  {
+    id: 'mensal-flex',
+    name: 'Plano Mensal Flex',
+    cycle: 'mensal',
+    price: 99.9,
+    description: 'Liberdade para treinar mês a mês com renovação automática sem fidelidade obrigatória.',
+    features: [
+      'Acesso ilimitado 7 dias por semana',
+      'Treinos de musculação e cardio completos',
+      'Grade de aulas em grupo (Spinning, FitDance, Pilates)',
+      'Avaliação física inicial gratuita com bioimpedância',
+      'Aplicativo Titan com treino digital personalizado',
+      'Sem taxa de fidelidade longa',
+    ],
+    popular: true,
+    badge: 'Mais Vendido',
+  },
+  {
+    id: 'anual-vip',
+    name: 'Plano Anual Titan VIP Pro',
+    cycle: 'anual',
+    price: 79.9, // R$ 79,90 por mês no plano anual
+    totalPriceAnnual: 958.8,
+    installments: '12x de R$ 79,90 sem juros',
+    description: 'A experiência máxima Titan com o menor valor mensal e todos os benefícios exclusivos VIP.',
+    features: [
+      'Acesso ILIMITADO à academia e áreas de treino',
+      'Traga 1 amigo para treinar com você 5x por mês grátis',
+      'Acesso livre à Cadeira de Massagem e área de recuperação',
+      '10% de desconto em qualquer produto na nossa loja de suplementos',
+      'Avaliação física com Bioimpedância mensal inclusa',
+      'Kit Boas-Vindas Titan (Squeeze + Camiseta Dry-Fit)',
+      'Acesso garantido nos horários de pico sem restrição',
+    ],
+    popular: false,
+    badge: 'Maior Economia (VIP)',
+  },
+  {
+    id: 'anual-duo',
+    name: 'Plano Anual Duo (Família/Treino em Dupla)',
+    cycle: 'anual',
+    price: 139.9,
+    totalPriceAnnual: 1678.8,
+    installments: '12x de R$ 139,90 sem juros',
+    description: 'Ideal para casal ou amigos que treinam juntos. Acesso completo para duas pessoas com preço promocional.',
+    features: [
+      '2 Matrículas completas no valor promocional',
+      'Acesso total à musculação e todas as aulas coletivas',
+      'Avaliação física individual gratuita para ambos',
+      'Acesso VIP completo à área de musculação e aulas',
+      'Desconto exclusivo de 15% na loja de suplementação',
+    ],
+    popular: false,
+    badge: 'Oferta em Dupla',
+  },
+];
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    id: 'whey-titan-100',
+    name: 'Whey Protein 100% Pure Titan (900g)',
+    category: 'whey',
+    price: 119.9,
+    originalPrice: 149.9,
+    rating: 4.9,
+    reviewsCount: 312,
+    image: wheyImage,
+    description: 'Proteína do soro do leite de altíssima pureza com 24g de proteína, 5.5g de BCAA e rápida absorção muscular por dose.',
+    nutritionInfo: {
+      protein: '24g',
+      carbs: '3.2g',
+      fats: '1.5g',
+      calories: '122 kcal',
+      portion: '30g (1 dosador)',
+    },
+    options: {
+      flavors: ['Chocolate Belga', 'Baunilha Suíça', 'Morango Silvestre', 'Doce de Leite '],
+      weights: ['900g', '1.8kg'],
+    },
+    inStock: true,
+    badge: 'Destaque',
+  },
+  {
+    id: 'creatina-titan-pure',
+    name: 'Creatina Monohidratada 100% Pura Titan (300g)',
+    category: 'creatine',
+    price: 89.9,
+    originalPrice: 109.9,
+    rating: 5.0,
+    reviewsCount: 489,
+    image: creatineImage,
+    description: 'Creatina micronizada livre de impurezas. Aumenta a força muscular, explosão no treino e volume celular. 100 doses de 3g.',
+    nutritionInfo: {
+      protein: '0g',
+      carbs: '0g',
+      fats: '0g',
+      calories: '0 kcal',
+      portion: '3g (1 scoop)',
+    },
+    options: {
+      flavors: ['Sem Sabor (Pura)', 'Laranja Citrus'],
+      weights: ['300g', '500g'],
+    },
+    inStock: true,
+    badge: 'Mais Vendido',
+  },
+  {
+    id: 'barrinha-cereal-crisp',
+    name: 'Caixa de Barrinhas Proteicas Titan Crisp (12 un)',
+    category: 'bars',
+    price: 69.9,
+    originalPrice: 79.9,
+    rating: 4.8,
+    reviewsCount: 185,
+    image: cerealBarImage,
+    description: 'Deliciosas e crocantes! Com 20g de proteína por barra, sem adição de açúcares. O snack perfeito pós-treino ou pré-treino rápido.',
+    nutritionInfo: {
+      protein: '20g',
+      carbs: '12g (Polyols)',
+      fats: '6g',
+      calories: '190 kcal',
+      portion: '45g (1 unidade)',
+    },
+    options: {
+      flavors: ['Trufa de Avelã', 'Cookies & Cream', 'Amendoim com Chocolate'],
+      sizes: ['Caixa 12 unidades', 'Unidade Avulsa (R$ 6,50)'],
+    },
+    inStock: true,
+    badge: 'Sem Açúcar',
+  },
+  {
+    id: 'barrinha-avulsa',
+    name: 'Barrinha de Cereal e Frutas Avulsa (40g)',
+    category: 'bars',
+    price: 4.5,
+    originalPrice: 6.0,
+    rating: 4.7,
+    reviewsCount: 94,
+    image: cerealBarImage,
+    description: 'Energia prática e rápida para o seu dia. Rica em fibras, castanhas e aveia integral.',
+    nutritionInfo: {
+      protein: '5g',
+      carbs: '18g',
+      fats: '3g',
+      calories: '110 kcal',
+      portion: '40g',
+    },
+    options: {
+      flavors: ['Banana e Mel', 'Frutas Vermelhas com Castanha', 'Chocolate Meio Amargo'],
+    },
+    inStock: true,
+  },
+  {
+    id: 'pre-treino-high-voltage',
+    name: 'Pré-Treino High Voltage Explosive (300g)',
+    category: 'preworkout',
+    price: 94.9,
+    originalPrice: 119.9,
+    rating: 4.9,
+    reviewsCount: 210,
+    image: 'https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?q=80&w=800&auto=format&fit=crop',
+    description: 'Fórmula ultra concentrada com Beta-Alanina, Cafeína Anidra (300mg), Taurina e Arginina para foco total e pump insano.',
+    nutritionInfo: {
+      protein: '0g',
+      carbs: '1g',
+      fats: '0g',
+      calories: '10 kcal',
+      portion: '10g (1 colher dosadora)',
+    },
+    options: {
+      flavors: ['Melancia Nuclear', 'Maçã Verde', 'Fruit Punch'],
+    },
+    inStock: true,
+    badge: 'Ultra Foco',
+  },
+  {
+    id: 'coqueteleira-inox-titan',
+    name: 'Coqueteleira Térmica de Inox Titan 750ml',
+    category: 'accessories',
+    price: 54.9,
+    originalPrice: 69.9,
+    rating: 4.9,
+    reviewsCount: 142,
+    image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=800&auto=format&fit=crop',
+    description: 'Mantém seu shake ou bebida gelada por até 12 horas. Aço inoxidável livre de BPA com mola misturadora inclusa.',
+    options: {
+      sizes: ['750ml'],
+      flavors: ['Preto Fosco', 'Inox Escovado', 'Dourado Titan'],
+    },
+    inStock: true,
+  },
+  {
+    id: 'regata-dry-fit-titan',
+    name: 'Regata Dry-Fit Titan Performance',
+    category: 'apparel',
+    price: 49.9,
+    originalPrice: 59.9,
+    rating: 4.8,
+    reviewsCount: 88,
+    image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=800&auto=format&fit=crop',
+    description: 'Tecido leve, respirável e com tecnologia de evaporação rápida de suor. Caimento perfeito para treinos intensos.',
+    options: {
+      sizes: ['P', 'M', 'G', 'GG'],
+      flavors: ['Preto Grafite', 'Cinza Mescla', 'Laranja Neoprene'],
+    },
+    inStock: true,
+  },
+  {
+    id: 'straps-profissionais',
+    name: 'Straps Profissionais de LIFT Titan (Par)',
+    category: 'accessories',
+    price: 29.9,
+    originalPrice: 39.9,
+    rating: 4.9,
+    reviewsCount: 167,
+    image: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800&auto=format&fit=crop',
+    description: 'Algodão reforçado com acolchoamento em neoprene para os punhos. Máxima aderência e segurança em levantamento terra e puxadas.',
+    inStock: true,
+  },
+];
+
+export const GYM_HERO_IMAGE = gymHeroImage;
+
+export const GYM_BRANCHES = [
+  {
+    id: 'paulista',
+    name: 'Unidade Paulista (Flagship)',
+    address: 'Av. Paulista, 1500 - Bela Vista, São Paulo - SP',
+    phone: '(11) 3344-5566',
+    hours: '24 Horas de Segunda a Sexta',
+    features: ['Estacionamento Grátis 2h', 'Cadeira de Massagem', 'Loja de Suplemento no local', 'Ar Climatizado VRF'],
+    mapUrl: 'https://maps.google.com/?q=Av.+Paulista,+1500',
+  },
+  {
+    id: 'jardins',
+    name: 'Unidade Jardins',
+    address: 'Rua Oscar Freire, 890 - Cerqueira César, São Paulo - SP',
+    phone: '(11) 3344-5577',
+    hours: '06:00 - 23:00',
+    features: ['Estúdio de Ciclismo', 'Espaço Crioterapia', 'Valet Parking', 'Lounge VIP'],
+    mapUrl: 'https://maps.google.com/?q=Rua+Oscar+Freire,+890',
+  },
+  {
+    id: 'pinheiros',
+    name: 'Unidade Pinheiros',
+    address: 'Rua Dos Pinheiros, 450 - Pinheiros, São Paulo - SP',
+    phone: '(11) 3344-5588',
+    hours: '05:30 - 22:30',
+    features: ['Área Externa Funcional', 'Pista de Corrida Indoor', 'Armários Inteligentes', 'Lanchonete Fit'],
+    mapUrl: 'https://maps.google.com/?q=Rua+Dos+Pinheiros,+450',
+  },
+];
+
+export const TESTIMONIALS = [
+  {
+    name: 'Lucas Andrade',
+    role: 'Membro há 2 anos',
+    text: 'A facilidade de poder pagar a diária quando preciso ou o plano mensal sem burocracia é incrível. A loja de suplementos entrega Whey gelado na hora do treino!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop',
+  },
+  {
+    name: 'Camila Rocha',
+    role: 'Plano Anual VIP',
+    text: 'Amo os equipamentos modernos e o benefício do Plano VIP de trazer amigas 5x por mês. A Creatina da casa é super pura e de excelente preço.',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=200&auto=format&fit=crop',
+  },
+  {
+    name: 'Rodrigo Silva',
+    role: 'Treina com Passe Diário',
+    text: 'Viajo muito a trabalho para SP e o passe diário de R$25 salva meus treinos. Estrutura impecável!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop',
+  },
+];

@@ -1,0 +1,6 @@
+{
+  "name": "Academia Titan Fitness",
+  "description": "Plataforma completa de academia com venda de planos e assinaturas (Diária, Mensal, Anual), loja de suplementos (Whey, Creatina, Barrinhas) e links de compartilhamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
